@@ -4,6 +4,8 @@ import { defaultBrandConfig } from '@agency/design-tokens';
 import { AppShell } from '../components/AppShell';
 import './globals.css';
 
+export const dynamic = 'force-dynamic';
+
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL ||
   (process.env.NODE_ENV === 'production' ? 'https://nexora.akuldravin.com' : 'http://localhost:8900');

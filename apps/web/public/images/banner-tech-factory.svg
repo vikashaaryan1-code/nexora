@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <rect width="1200" height="675" rx="24" fill="#EAF1FA"/>
+  <!-- Desktop Frame -->
+  <rect x="90" y="85" width="760" height="505" rx="20" fill="#FFFFFF" stroke="#E5EAF1" stroke-width="2"/>
+  <rect x="90" y="85" width="760" height="44" rx="20" fill="#142C4B"/>
+  <rect x="130" y="160" width="320" height="24" rx="6" fill="#142C4B"/>
+  <rect x="130" y="200" width="440" height="14" rx="4" fill="#5A6B82" fill-opacity="0.35"/>
+  <rect x="130" y="245" width="680" height="150" rx="12" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <rect x="155" y="275" width="180" height="14" rx="4" fill="#356FC1"/>
+  <rect x="155" y="305" width="320" height="12" rx="4" fill="#142C4B" fill-opacity="0.3"/>
+  <rect x="155" y="335" width="260" height="12" rx="4" fill="#142C4B" fill-opacity="0.2"/>
+  <rect x="130" y="420" width="210" height="130" rx="12" fill="#EAF1FA"/>
+  <rect x="365" y="420" width="210" height="130" rx="12" fill="#EAF1FA"/>
+  <rect x="600" y="420" width="210" height="130" rx="12" fill="#142C4B"/>
+  <!-- Mobile App Frame -->
+  <rect x="885" y="65" width="245" height="545" rx="34" fill="#142C4B"/>
+  <rect x="899" y="82" width="217" height="511" rx="24" fill="#F7F9FC"/>
+  <rect x="915" y="108" width="185" height="90" rx="12" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <rect x="931" y="126" width="100" height="12" rx="4" fill="#356FC1"/>
+  <rect x="931" y="150" width="140" height="20" rx="4" fill="#142C4B"/>
+  <rect x="915" y="214" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <rect x="915" y="340" width="185" height="110" rx="12" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <rect x="915" y="468" width="185" height="44" rx="10" fill="#356FC1"/>
+</svg>

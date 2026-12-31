@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="60%" stop-color="#F7F9FC"/>
+      <stop offset="100%" stop-color="#EAF1FA"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142C4B"/>
+      <stop offset="100%" stop-color="#356FC1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#room)"/>
+  <!-- Sunlit Glass Boardroom Backdrop -->
+  <rect x="48" y="42" width="1104" height="591" rx="22" fill="#FFFFFF" stroke="#E5EAF1" stroke-width="2"/>
+  <rect x="76" y="68" width="1048" height="290" rx="16" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <!-- Large Wall Marketing Command Screen -->
+  <rect x="190" y="92" width="820" height="242" rx="14" fill="#FFFFFF" stroke="#D5DFEC" stroke-width="2"/>
+  <rect x="215" y="114" width="230" height="18" rx="5" fill="#142C4B"/>
+  <rect x="215" y="142" width="150" height="10" rx="4" fill="#356FC1" fill-opacity="0.5"/>
+  <!-- Live ROAS & SEO Curves on Wall Display -->
+  <path d="M225 292 C310 278, 370 218, 450 226 C530 234, 600 158, 720 142" stroke="#356FC1" stroke-width="5" stroke-linecap="round"/>
+  <path d="M225 292 C310 278, 370 218, 450 226 C530 234, 600 158, 720 142 L720 310 L225 310 Z" fill="#356FC1" fill-opacity="0.1"/>
+  <circle cx="720" cy="142" r="8" fill="#0F9D58"/>
+  <!-- Floating Metric Pills on Display -->
+  <rect x="756" y="116" width="228" height="58" rx="10" fill="#EAF1FA"/>
+  <rect x="774" y="130" width="90" height="10" rx="4" fill="#356FC1"/>
+  <rect x="774" y="148" width="130" height="14" rx="4" fill="#142C4B"/>
+  <rect x="756" y="188" width="228" height="58" rx="10" fill="#E6F4EA"/>
+  <rect x="774" y="202" width="105" height="10" rx="4" fill="#0F9D58"/>
+  <rect x="774" y="220" width="145" height="14" rx="4" fill="#142C4B"/>
+  <rect x="756" y="260" width="228" height="54" rx="10" fill="url(#navyGrad)"/>
+  <rect x="774" y="280" width="150" height="14" rx="4" fill="#FFFFFF"/>
+
+  <!-- Conference Table Surface -->
+  <path d="M120 475 L1080 475 L1140 615 L60 615 Z" fill="#EAF1FA" stroke="#D5DFEC" stroke-width="2"/>
+
+  <!-- Left Person: Account Manager (Navy Blazer) -->
+  <circle cx="340" cy="340" r="46" fill="#F2C9AC"/>
+  <path d="M294 334 C296 296, 384 296, 386 334 C372 316, 312 316, 294 334 Z" fill="#142C4B"/>
+  <path d="M250 475 C255 405, 425 405, 430 475 Z" fill="#142C4B"/>
+  <path d="M322 405 L340 455 L358 405 Z" fill="#FFFFFF"/>
+  <!-- Manager Pointing Toward Shared Dashboard -->
+  <path d="M405 425 L525 385" stroke="#142C4B" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="530" cy="383" r="10" fill="#F2C9AC"/>
+
+  <!-- Right Person: Enterprise Client (Light Tailored Suit) -->
+  <circle cx="860" cy="336" r="46" fill="#E8B998"/>
+  <path d="M812 330 C816 290, 904 290, 908 330 C890 310, 830 310, 812 330 Z" fill="#202B3A"/>
+  <path d="M770 475 C775 405, 945 405, 950 475 Z" fill="#356FC1"/>
+  <path d="M842 405 L860 455 L878 405 Z" fill="#FFFFFF"/>
+
+  <!-- Shared Sleek Laptop on Table -->
+  <rect x="495" y="405" width="210" height="125" rx="10" fill="#142C4B"/>
+  <rect x="505" y="415" width="190" height="105" rx="6" fill="#FFFFFF"/>
+  <path d="M520 495 L560 468 L600 476 L675 432" stroke="#0F9D58" stroke-width="4" stroke-linecap="round"/>
+  <path d="M470 530 L730 530 L748 548 L452 548 Z" fill="#D5DFEC"/>
+</svg>

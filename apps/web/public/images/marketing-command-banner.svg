@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" fill="none">
+  <defs>
+    <linearGradient id="cmdBg" x1="0" y1="0" x2="1200" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#142C4B"/>
+      <stop offset="100%" stop-color="#244B7D"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="560" rx="24" fill="url(#cmdBg)"/>
+  <circle cx="1060" cy="110" r="190" fill="#356FC1" fill-opacity="0.22"/>
+  <rect x="56" y="56" width="1088" height="448" rx="18" fill="#FFFFFF" fill-opacity="0.06" stroke="#FFFFFF" stroke-opacity="0.16"/>
+  <!-- 3 Marketing Channel Cards -->
+  <rect x="92" y="96" width="318" height="180" rx="14" fill="#FFFFFF"/>
+  <rect x="118" y="122" width="110" height="14" rx="4" fill="#EAF1FA"/>
+  <rect x="118" y="150" width="190" height="28" rx="6" fill="#142C4B"/>
+  <path d="M118 242 L178 214 L238 224 L365 186" stroke="#356FC1" stroke-width="5" stroke-linecap="round"/>
+  <rect x="441" y="96" width="318" height="180" rx="14" fill="#FFFFFF"/>
+  <rect x="467" y="122" width="130" height="14" rx="4" fill="#E6F4EA"/>
+  <rect x="467" y="150" width="170" height="28" rx="6" fill="#0F9D58"/>
+  <rect x="467" y="200" width="260" height="42" rx="8" fill="#F7F9FC"/>
+  <rect x="790" y="96" width="318" height="180" rx="14" fill="#356FC1"/>
+  <rect x="816" y="122" width="120" height="14" rx="4" fill="#FFFFFF" fill-opacity="0.3"/>
+  <rect x="816" y="150" width="210" height="28" rx="6" fill="#FFFFFF"/>
+  <rect x="816" y="200" width="260" height="42" rx="8" fill="#142C4B" fill-opacity="0.35"/>
+  <!-- Bottom Attribution Pipeline -->
+  <rect x="92" y="306" width="1016" height="162" rx="14" fill="#FFFFFF"/>
+  <rect x="124" y="338" width="210" height="96" rx="10" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <rect x="372" y="338" width="210" height="96" rx="10" fill="#EAF1FA" stroke="#356FC1"/>
+  <rect x="620" y="338" width="210" height="96" rx="10" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <rect x="868" y="338" width="210" height="96" rx="10" fill="#E6F4EA"/>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#EAF1FA"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142C4B"/>
+      <stop offset="100%" stop-color="#356FC1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" rx="28" fill="url(#bg)"/>
+  <circle cx="1020" cy="120" r="180" fill="#356FC1" fill-opacity="0.06"/>
+  <circle cx="180" cy="560" r="140" fill="#142C4B" fill-opacity="0.05"/>
+  <!-- Main OS Window -->
+  <rect x="80" y="70" width="1040" height="535" rx="20" fill="#FFFFFF" stroke="#E5EAF1" stroke-width="2"/>
+  <rect x="80" y="70" width="1040" height="52" rx="20" fill="#F7F9FC"/>
+  <circle cx="116" cy="96" r="6" fill="#E5EAF1"/>
+  <circle cx="138" cy="96" r="6" fill="#E5EAF1"/>
+  <circle cx="160" cy="96" r="6" fill="#E5EAF1"/>
+  <rect x="440" y="84" width="320" height="24" rx="8" fill="#EAF1FA"/>
+  <!-- Left Sidebar -->
+  <rect x="104" y="144" width="190" height="436" rx="12" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <rect x="122" y="168" width="154" height="32" rx="8" fill="url(#accent)"/>
+  <rect x="122" y="216" width="130" height="16" rx="6" fill="#E5EAF1"/>
+  <rect x="122" y="248" width="144" height="16" rx="6" fill="#E5EAF1"/>
+  <rect x="122" y="280" width="118" height="16" rx="6" fill="#E5EAF1"/>
+  <rect x="122" y="312" width="140" height="16" rx="6" fill="#E5EAF1"/>
+  <!-- KPI Bento Row -->
+  <rect x="318" y="144" width="240" height="118" rx="14" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <rect x="338" y="166" width="90" height="12" rx="4" fill="#EAF1FA"/>
+  <rect x="338" y="192" width="140" height="28" rx="6" fill="#142C4B"/>
+  <rect x="338" y="232" width="70" height="10" rx="4" fill="#0F9D58" fill-opacity="0.25"/>
+  <rect x="578" y="144" width="240" height="118" rx="14" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <rect x="598" y="166" width="100" height="12" rx="4" fill="#EAF1FA"/>
+  <rect x="598" y="192" width="120" height="28" rx="6" fill="#356FC1"/>
+  <rect x="598" y="232" width="85" height="10" rx="4" fill="#356FC1" fill-opacity="0.2"/>
+  <rect x="838" y="144" width="256" height="118" rx="14" fill="url(#accent)"/>
+  <rect x="858" y="166" width="110" height="12" rx="4" fill="#FFFFFF" fill-opacity="0.3"/>
+  <rect x="858" y="192" width="160" height="28" rx="6" fill="#FFFFFF"/>
+  <!-- Growth Chart & Workflow Nodes -->
+  <rect x="318" y="282" width="480" height="298" rx="14" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <path d="M350 510 C420 490, 460 410, 530 420 C600 430, 650 340, 760 320" stroke="#356FC1" stroke-width="4" stroke-linecap="round"/>
+  <path d="M350 510 C420 490, 460 410, 530 420 C600 430, 650 340, 760 320 L760 540 L350 540 Z" fill="#356FC1" fill-opacity="0.08"/>
+  <circle cx="530" cy="420" r="7" fill="#142C4B"/>
+  <circle cx="760" cy="320" r="7" fill="#356FC1"/>
+  <!-- Right AI Approval Panel -->
+  <rect x="818" y="282" width="276" height="298" rx="14" fill="#F7F9FC" stroke="#E5EAF1"/>
+  <rect x="838" y="304" width="236" height="72" rx="10" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <circle cx="864" cy="340" r="14" fill="#EAF1FA"/>
+  <rect x="890" y="326" width="140" height="12" rx="4" fill="#142C4B"/>
+  <rect x="890" y="346" width="100" height="10" rx="4" fill="#5A6B82" fill-opacity="0.4"/>
+  <rect x="838" y="392" width="236" height="72" rx="10" fill="#FFFFFF" stroke="#E5EAF1"/>
+  <circle cx="864" cy="428" r="14" fill="#E6F4EA"/>
+  <rect x="890" y="414" width="150" height="12" rx="4" fill="#142C4B"/>
+  <rect x="890" y="434" width="110" height="10" rx="4" fill="#0F9D58" fill-opacity="0.5"/>
+  <rect x="838" y="480" width="236" height="44" rx="10" fill="#356FC1"/>
+</svg>

@@ -1,0 +1,23 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: agency_os_postgres
+    environment:
+      POSTGRES_USER: agency
+      POSTGRES_PASSWORD: agency_dev_password
+      POSTGRES_DB: agency_os
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ../../database/migrations/001_initial_schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ../../database/policies/002_rls_tenant_isolation.sql:/docker-entrypoint-initdb.d/02_rls.sql:ro
+
+  redis:
+    image: redis:7-alpine
+    container_name: agency_os_redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  pgdata:

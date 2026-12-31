@@ -1,0 +1,24 @@
+FROM node:22-alpine AS base
+WORKDIR /app
+
+COPY package.json package-lock.json* ./
+COPY packages/types/package.json ./packages/types/
+COPY packages/design-tokens/package.json ./packages/design-tokens/
+COPY services/api/package.json ./services/api/
+
+RUN npm install --ignore-scripts
+
+COPY packages/types ./packages/types
+COPY packages/design-tokens ./packages/design-tokens
+COPY services/api ./services/api
+
+RUN npm run build --workspace=@agency/types && npm run build --workspace=@agency/api
+
+ENV NODE_ENV=production
+ENV PORT=4000
+EXPOSE 4000
+
+HEALTHCHECK --interval=30s --timeout=5s --start-period=15s --retries=3 \
+  CMD wget -qO- http://127.0.0.1:4000/health || exit 1
+
+CMD ["node", "services/api/dist/index.js"]

@@ -1,0 +1,28 @@
+{
+  "name": "global-agency-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "International AI Digital Growth & Technology Agency Operating System",
+  "workspaces": [
+    "apps/*",
+    "services/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=@agency/api\" \"npm run dev --workspace=@agency/web\"",
+    "dev:api": "npm run dev --workspace=@agency/api",
+    "dev:web": "npm run dev --workspace=@agency/web",
+    "build": "npm run build --workspace=@agency/types && npm run build --workspace=@agency/design-tokens && npm run build --workspace=@agency/api && npm run build --workspace=@agency/web",
+    "typecheck": "npm run typecheck --workspace=@agency/api && npm run typecheck --workspace=@agency/web",
+    "test": "npm test --workspace=@agency/api",
+    "db:migrate": "npm run db:migrate --workspace=@agency/api",
+    "db:seed": "npm run db:seed --workspace=@agency/api"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

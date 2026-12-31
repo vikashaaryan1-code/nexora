@@ -1,0 +1,17 @@
+{
+  "expo": {
+    "name": "Global Agency OS",
+    "slug": "global-agency-os",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.agency.os.mobile"
+    },
+    "android": {
+      "package": "com.agency.os.mobile"
+    }
+  }
+}

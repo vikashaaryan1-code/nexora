@@ -119,17 +119,18 @@ export function AppShell({ children }: { children: React.ReactNode }) {
     return false;
   });
 
-  const needsAuth = PROTECTED_ROUTES.includes(pathname);
+  const currentPath = pathname || '';
+  const needsAuth = PROTECTED_ROUTES.includes(currentPath);
   const unauthenticatedBlock = authChecked && needsAuth && !currentUser;
   const roleBlock =
     authChecked &&
     currentUser &&
-    ((pathname === '/admin' && !isAdmin) ||
-      (pathname === '/head-branch' && !isHeadBranch) ||
-      (pathname === '/branches' && !isBranchLevel) ||
-      (pathname === '/payroll' && !isStaff) ||
-      (pathname === '/ai' && !isAiLevel) ||
-      (pathname === '/workspace' && !isStaff));
+    ((currentPath === '/admin' && !isAdmin) ||
+      (currentPath === '/head-branch' && !isHeadBranch) ||
+      (currentPath === '/branches' && !isBranchLevel) ||
+      (currentPath === '/payroll' && !isStaff) ||
+      (currentPath === '/ai' && !isAiLevel) ||
+      (currentPath === '/workspace' && !isStaff));
 
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
